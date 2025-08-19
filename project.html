@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Akshith Reddy - Projects</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: 'Poppins', sans-serif;
+      background: #0f0f0f;
+      color: #f1f1f1;
+    }
+
+    header {
+      text-align: center;
+      padding: 50px 20px 20px;
+      background: linear-gradient(90deg, #ff6a00, #ee0979);
+      color: white;
+      font-size: 2.5rem;
+      letter-spacing: 2px;
+      font-weight: 600;
+    }
+
+    .projects {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 25px;
+      padding: 50px 10%;
+    }
+
+    .project-card {
+      background: #1a1a1a;
+      border-radius: 15px;
+      padding: 25px;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .project-card::before {
+      content: '';
+      position: absolute;
+      top: -50%;
+      left: -50%;
+      width: 200%;
+      height: 200%;
+      background: conic-gradient(#ff6a00, #ee0979, #ff6a00);
+      animation: rotate 6s linear infinite;
+      z-index: 0;
+    }
+
+    @keyframes rotate {
+      0% { transform: rotate(0); }
+      100% { transform: rotate(360deg); }
+    }
+
+    .project-card .content {
+      position: relative;
+      background: #1a1a1a;
+      border-radius: 12px;
+      padding: 20px;
+      z-index: 1;
+    }
+
+    .project-card h3 {
+      color: #ff6a00;
+      margin-bottom: 10px;
+      font-size: 1.4rem;
+    }
+
+    .project-card p {
+      font-size: 0.95rem;
+      color: #dcdcdc;
+      line-height: 1.5;
+    }
+
+    .project-card:hover {
+      transform: translateY(-10px);
+      box-shadow: 0px 15px 30px rgba(0,0,0,0.6);
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: #111;
+      color: #aaa;
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    🚀 My Projects
+  </header>
+
+  <section class="projects">
+    <div class="project-card">
+      <div class="content">
+        <h3>Python - Weather App 🌦️</h3>
+        <p>A Python application that fetches real-time weather data using APIs and displays it in a simple UI.</p>
+      </div>
+    </div>
+
+    <div class="project-card">
+      <div class="content">
+        <h3>JavaScript - Portfolio Website 🌐</h3>
+        <p>A responsive personal portfolio built using HTML, CSS, and JavaScript with animations and interactive UI.</p>
+      </div>
+    </div>
+
+    <div class="project-card">
+      <div class="content">
+        <h3>Java - Student Management System 🎓</h3>
+        <p>A Java-based console application to manage student records, grades, and course details efficiently.</p>
+      </div>
+    </div>
+
+    <div class="project-card">
+      <div class="content">
+        <h3>Fun Project - Meme Generator 😂</h3>
+        <p>A JavaScript tool that lets users upload images, add captions, and generate memes instantly.</p>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    © 2025 | Designed by Akshith Reddy
+  </footer>
+</body>
+</html>
